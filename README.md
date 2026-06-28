@@ -24,7 +24,7 @@ When creating a new issue, **fill in the template** and include the following in
 | **Expected behaviour** | What should have happened? |
 | **Actual behaviour** | What actually happened? (include console errors) |
 
-### Attachments
+### Attachments（Optional)
 
 - **Full server log** from startup to the error (use a paste site like [paste.gg](https://paste.gg) or [GitHub Gist](https://gist.github.com)).
 - **Screenshots** of the GUI if the issue is visual.
